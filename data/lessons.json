@@ -1,0 +1,297 @@
+{
+  "lessons": [
+    {
+      "id": "a1-01",
+      "level": "A1",
+      "topic": "Знакомство",
+      "title": "Hello! My name is Anna",
+      "kind": "мультфильм",
+      "suggested_source": "Ориентир: сцена знакомства из детского мультсериала (например, Peppa Pig) с официального канала. Реплики ниже учебные, написаны для демонстрации.",
+      "video": {"file": "a1-01.mp4", "url": ""},
+      "scene": [
+        {"speaker": "Anna", "text": "Hello! My name is Anna.", "ru": "Привет! Меня зовут Анна."},
+        {"speaker": "Tom", "text": "Hi, Anna! I am Tom.", "ru": "Привет, Анна! Я Том."},
+        {"speaker": "Anna", "text": "Nice to meet you, Tom.", "ru": "Приятно познакомиться, Том."},
+        {"speaker": "Tom", "text": "Nice to meet you, too. Do you like cats?", "ru": "Мне тоже приятно. Ты любишь кошек?"},
+        {"speaker": "Anna", "text": "Yes, I do. I have a cat.", "ru": "Да, люблю. У меня есть кошка."}
+      ],
+      "key_line": 0,
+      "context": "Две девочки и мальчик впервые встречаются на детской площадке. Анна здоровается первой и называет своё имя.",
+      "interpretations": [
+        {"text": "Привет! Меня зовут Анна.", "fits": "yes", "note": "Верно: My name is... это стандартный способ назвать своё имя."},
+        {"text": "Привет! Я люблю Анну.", "fits": "no", "note": "Слово name значит «имя», а не «любить»."},
+        {"text": "Пока! Мне нравится Анна.", "fits": "no", "note": "Hello это приветствие, а не прощание."}
+      ],
+      "analysis": [
+        {"title": "Лексика", "text": "Hello и Hi: приветствия. Name: имя. Nice to meet you: «приятно познакомиться»."},
+        {"title": "Грамматика", "text": "My name is... = «Меня зовут...». I am Tom можно сократить до I'm Tom."},
+        {"title": "Произношение", "text": "В слове name гласная читается как [ei]: [neim]. Фразу Nice to meet you говорят слитно: «найс ту мийт ю»."}
+      ],
+      "exercises": [
+        {"id": "e1", "type": "choice", "skill": "listening", "prompt": "Как зовут девочку в сцене?", "options": ["Anna", "Tom", "Kate"], "answer": "Anna", "explanation": "Девочка сама говорит: My name is Anna."},
+        {"id": "e2", "type": "truefalse", "skill": "listening", "prompt": "Anna has a cat.", "answer": true, "explanation": "В конце сцены Анна говорит: I have a cat."},
+        {"id": "e3", "type": "choice", "skill": "interpretation", "prompt": "Что значит фраза “Nice to meet you”?", "options": ["Приятно познакомиться", "До свидания", "Как дела?"], "answer": "Приятно познакомиться", "explanation": "Эту фразу говорят при первой встрече."},
+        {"id": "e4", "type": "fill", "skill": "vocabulary", "prompt": "My ____ is Anna.", "accepted": ["name"], "hint": "Слово значит «имя».", "explanation": "My name is Anna: «Меня зовут Анна»."},
+        {"id": "e5", "type": "choice", "skill": "vocabulary", "prompt": "Выберите слово: “Do you ____ cats?”", "options": ["like", "have", "go"], "answer": "like", "explanation": "Do you like...? значит «Тебе нравится...?»."},
+        {"id": "e6", "type": "open", "skill": "application", "prompt": "Представьтесь по-английски: напишите фразу, которая начинается с “My name is”.", "groups": [["my name is"]], "min_words": 4, "model_answer": "My name is Ibrahim.", "explanation": "Подставьте своё имя после My name is."}
+      ],
+      "vocabulary": [
+        {"expr": "My name is...", "ru": "Меня зовут...", "example": "My name is Anna."},
+        {"expr": "Nice to meet you", "ru": "Приятно познакомиться", "example": "Nice to meet you, Tom."},
+        {"expr": "Do you like...?", "ru": "Тебе нравится...?", "example": "Do you like cats?"}
+      ],
+      "quiz": [
+        {"q": "Как по-английски «Приятно познакомиться»?", "options": ["Nice to meet you", "Good night", "See you later"], "answer": "Nice to meet you", "explanation": "Nice to meet you говорят при знакомстве."},
+        {"q": "Какое из слов является приветствием?", "options": ["Hello", "Goodbye", "Sorry"], "answer": "Hello", "explanation": "Goodbye это прощание, Sorry это «извините»."},
+        {"q": "Выберите правильный вариант: “I ____ a cat.”", "options": ["have", "has", "am"], "answer": "have", "explanation": "С местоимением I используется have."}
+      ]
+    },
+    {
+      "id": "a2-01",
+      "level": "A2",
+      "topic": "Кафе и покупки",
+      "title": "Would you like something to drink?",
+      "kind": "фильм",
+      "suggested_source": "Ориентир: бытовая сцена в кафе или магазине из семейного фильма (например, Paddington) по лицензии. Реплики ниже учебные.",
+      "video": {"file": "a2-01.mp4", "url": ""},
+      "scene": [
+        {"speaker": "Waiter", "text": "Hello! Would you like something to drink?", "ru": "Здравствуйте! Хотите что-нибудь выпить?"},
+        {"speaker": "Mia", "text": "Yes, some water, please.", "ru": "Да, воды, пожалуйста."},
+        {"speaker": "Waiter", "text": "Anything to eat?", "ru": "Что-нибудь поесть?"},
+        {"speaker": "Mia", "text": "A cheese sandwich, please. How much is it?", "ru": "Сэндвич с сыром, пожалуйста. Сколько он стоит?"},
+        {"speaker": "Waiter", "text": "It's four dollars.", "ru": "Четыре доллара."}
+      ],
+      "key_line": 0,
+      "context": "Мия заходит в небольшое кафе. Официант вежливо предлагает ей выбрать напиток.",
+      "interpretations": [
+        {"text": "Хотите что-нибудь выпить?", "fits": "yes", "note": "Верно: Would you like...? это вежливое предложение."},
+        {"text": "Вы уже что-нибудь выпили?", "fits": "no", "note": "Would you like... спрашивает о желании, а не о прошлом действии."},
+        {"text": "Принести вам счёт?", "fits": "no", "note": "О счёте в реплике ничего нет, речь идёт о напитке (drink)."}
+      ],
+      "analysis": [
+        {"title": "Лексика", "text": "drink: напиток или «пить», sandwich: бутерброд, How much is it?: «Сколько это стоит?»."},
+        {"title": "Грамматика", "text": "Would you like + something/anything: вежливое предложение. Something обычно в утверждениях и предложениях, anything в вопросах и отрицаниях."},
+        {"title": "Произношение", "text": "Would you часто звучит слитно как «вуджу». Это нормальная разговорная форма."}
+      ],
+      "exercises": [
+        {"id": "e1", "type": "order", "skill": "listening", "prompt": "Расставьте реплики сцены в правильном порядке.", "items": ["Hello! Would you like something to drink?", "Yes, some water, please.", "Anything to eat?", "A cheese sandwich, please."], "explanation": "Сначала предлагают напиток, потом еду."},
+        {"id": "e2", "type": "truefalse", "skill": "listening", "prompt": "Mia orders tea.", "answer": false, "explanation": "Мия просит воду (water), а не чай."},
+        {"id": "e3", "type": "truefalse", "skill": "listening", "prompt": "The sandwich costs four dollars.", "answer": true, "explanation": "Официант говорит: It's four dollars."},
+        {"id": "e4", "type": "choice", "skill": "interpretation", "prompt": "Как понять реплику “Would you like something to drink?”", "options": ["Хотите что-нибудь выпить?", "Вы любите пить воду?", "Где мой напиток?"], "answer": "Хотите что-нибудь выпить?", "explanation": "Would you like...? это вежливое предложение, а не вопрос о привычках."},
+        {"id": "e5", "type": "fill", "skill": "vocabulary", "prompt": "Would you like something to ____?", "accepted": ["drink"], "hint": "Напиток.", "explanation": "something to drink: «что-нибудь выпить»."},
+        {"id": "e6", "type": "choice", "skill": "vocabulary", "prompt": "Что значит “How much is it?”", "options": ["Сколько это стоит?", "Как это называется?", "Где это находится?"], "answer": "Сколько это стоит?", "explanation": "How much...? спрашивает о цене."},
+        {"id": "e7", "type": "open", "skill": "application", "prompt": "Составьте 2-3 фразы: закажите в кафе чай. Используйте please.", "groups": [["tea"], ["please"]], "min_words": 5, "model_answer": "Hello! A tea, please. How much is it?", "explanation": "В заказе обычно называют напиток и добавляют please."}
+      ],
+      "vocabulary": [
+        {"expr": "Would you like...?", "ru": "Хотите...? (вежливо)", "example": "Would you like some tea?"},
+        {"expr": "How much is it?", "ru": "Сколько это стоит?", "example": "How much is the sandwich?"},
+        {"expr": "Anything to eat?", "ru": "Что-нибудь поесть?", "example": "Anything to eat, sir?"}
+      ],
+      "quiz": [
+        {"q": "Как вежливо предложить напиток?", "options": ["Would you like something to drink?", "Drink now!", "You drink?"], "answer": "Would you like something to drink?", "explanation": "Would you like... это вежливая форма."},
+        {"q": "Выберите: “A cheese sandwich, ____.”", "options": ["please", "pleasing", "pleased"], "answer": "please", "explanation": "Please добавляет вежливость к просьбе."},
+        {"q": "Что значит “It's four dollars”?", "options": ["Это стоит четыре доллара", "Это четвёртый доллар", "Мне нужно четыре доллара"], "answer": "Это стоит четыре доллара", "explanation": "It's + сумма: так называют цену."}
+      ]
+    },
+    {
+      "id": "b1-01",
+      "level": "B1",
+      "topic": "Друзья и планы",
+      "title": "It's up to you",
+      "kind": "мультфильм",
+      "suggested_source": "Ориентир: сцена планирования поездки друзьями из анимационного фильма (например, Toy Story) по лицензии. Реплики ниже учебные.",
+      "video": {"file": "b1-01.mp4", "url": ""},
+      "scene": [
+        {"speaker": "Sam", "text": "So, where do you want to go on Saturday?", "ru": "Так куда ты хочешь поехать в субботу?"},
+        {"speaker": "Lena", "text": "It's up to you. I'm happy with anything.", "ru": "Решай ты. Меня устроит что угодно."},
+        {"speaker": "Sam", "text": "Then let's go to the lake. We could set off early.", "ru": "Тогда поедем на озеро. Можем выехать пораньше."},
+        {"speaker": "Lena", "text": "Sounds good. I'll pick you up at eight.", "ru": "Отлично. Я заеду за тобой в восемь."},
+        {"speaker": "Sam", "text": "Great, I'm looking forward to it.", "ru": "Здорово, жду с нетерпением."}
+      ],
+      "key_line": 1,
+      "context": "Двое друзей планируют выходные. Сэм спрашивает, куда поехать, а Лена не хочет настаивать на своём варианте.",
+      "interpretations": [
+        {"text": "Решай ты, мне подойдёт любой вариант.", "fits": "yes", "note": "Подходит к сцене: сразу после реплики Лена говорит, что её устроит что угодно."},
+        {"text": "Это зависит от тебя (и я не хочу за это отвечать).", "fits": "maybe", "note": "В другой ситуации с недовольным тоном фраза может звучать как упрёк, но здесь тон дружелюбный."},
+        {"text": "Я уже всё решила.", "fits": "no", "note": "Фраза говорит об обратном: решение передаётся собеседнику."}
+      ],
+      "analysis": [
+        {"title": "Идиома", "text": "It's up to you: «решать тебе». Похожие выражения: it's your call, you decide."},
+        {"title": "Фразовые глаголы", "text": "set off: отправиться в путь, pick up: заехать за кем-то и забрать, look forward to: ждать с нетерпением."},
+        {"title": "Грамматика", "text": "После look forward to идёт существительное или форма на -ing: I'm looking forward to seeing you."},
+        {"title": "Интонация", "text": "Ровный, тёплый тон показывает, что Лена открыта к любому варианту. Раздражённый тон изменил бы смысл фразы."}
+      ],
+      "exercises": [
+        {"id": "e1", "type": "choice", "skill": "listening", "prompt": "Куда друзья решают поехать?", "options": ["To the lake", "To the mountains", "To the cinema"], "answer": "To the lake", "explanation": "Сэм предлагает: let's go to the lake."},
+        {"id": "e2", "type": "choice", "skill": "listening", "prompt": "Во сколько Лена заедет за Сэмом?", "options": ["At eight", "At nine", "At six"], "answer": "At eight", "explanation": "Лена говорит: I'll pick you up at eight."},
+        {"id": "e3", "type": "choice", "skill": "interpretation", "prompt": "Что значит “It's up to you” в этой сцене?", "options": ["Тебе решать", "Это зависит от погоды", "Я уже решила"], "answer": "Тебе решать", "explanation": "Лена передаёт выбор Сэму."},
+        {"id": "e4", "type": "choice", "skill": "interpretation", "prompt": "Каково намерение Лены?", "options": ["Ей всё равно, она готова согласиться с Сэмом", "Она спорит с Сэмом", "Она отказывается ехать"], "answer": "Ей всё равно, она готова согласиться с Сэмом", "explanation": "Подтверждение: I'm happy with anything."},
+        {"id": "e5", "type": "choice", "skill": "vocabulary", "prompt": "Что значит фразовый глагол “set off”?", "options": ["Отправиться в путь", "Выключить", "Упасть"], "answer": "Отправиться в путь", "explanation": "We could set off early: «можем выехать пораньше»."},
+        {"id": "e6", "type": "fill", "skill": "vocabulary", "prompt": "I'm looking forward ____ it.", "accepted": ["to"], "hint": "Предлог после look forward.", "explanation": "look forward to + существительное или -ing."},
+        {"id": "e7", "type": "open", "skill": "application", "prompt": "Перефразируйте “It's up to you” другими английскими словами или составьте свой пример с этой фразой.", "groups": [["up to you", "you decide", "your choice", "you choose", "your call", "your decision"]], "min_words": 4, "model_answer": "It's your call. / You decide. / It's up to you where we eat.", "explanation": "Проверка простая: ищется любое из подходящих выражений. Сверьтесь с образцом."}
+      ],
+      "vocabulary": [
+        {"expr": "It's up to you", "ru": "Решать тебе", "example": "Pizza or pasta? It's up to you."},
+        {"expr": "set off", "ru": "отправиться в путь", "example": "We set off at six."},
+        {"expr": "pick (someone) up", "ru": "заехать за кем-то", "example": "I'll pick you up at eight."},
+        {"expr": "look forward to", "ru": "ждать с нетерпением", "example": "I'm looking forward to the trip."}
+      ],
+      "quiz": [
+        {"q": "Выберите правильный вариант: “I'm looking forward to ____ you.”", "options": ["seeing", "see", "saw"], "answer": "seeing", "explanation": "После look forward to ставится форма на -ing."},
+        {"q": "Что значит “pick you up”?", "options": ["заехать за тобой", "выбрать тебя", "поднять тебя"], "answer": "заехать за тобой", "explanation": "В бытовой речи pick up часто значит «забрать, заехать»."},
+        {"q": "Какое выражение близко по смыслу к “It's up to you”?", "options": ["It's your call", "It's too late", "It's not mine"], "answer": "It's your call", "explanation": "Your call: «твоё решение»."}
+      ]
+    },
+    {
+      "id": "b2-01",
+      "level": "B2",
+      "topic": "Работа и споры",
+      "title": "I wouldn't go that far",
+      "kind": "фильм",
+      "suggested_source": "Ориентир: рабочий диалог с обсуждением сроков из офисной комедии (например, The Intern) по лицензии. Реплики ниже учебные.",
+      "video": {"file": "b2-01.mp4", "url": ""},
+      "scene": [
+        {"speaker": "Manager", "text": "So the product is basically ready. Let's launch next week.", "ru": "Итак, продукт в основном готов. Запускаемся на следующей неделе."},
+        {"speaker": "Dana", "text": "I wouldn't go that far. Some tests are still failing.", "ru": "Я бы так не сказала. Часть тестов всё ещё не проходит."},
+        {"speaker": "Manager", "text": "We're gonna miss the deadline otherwise.", "ru": "Иначе мы сорвём срок."},
+        {"speaker": "Dana", "text": "Fair enough. How about releasing it to a small group first?", "ru": "Резонно. Как насчёт выпуска сначала для небольшой группы?"},
+        {"speaker": "Manager", "text": "Alright, let's meet halfway.", "ru": "Ладно, найдём компромисс."}
+      ],
+      "key_line": 1,
+      "context": "На рабочей встрече менеджер говорит, что продукт «в основном готов». Дана знает о проблемах с тестами и осторожно возражает.",
+      "interpretations": [
+        {"text": "Я бы так не сказала: ты преувеличиваешь степень готовности.", "fits": "yes", "note": "Верно: фраза мягко возражает против слишком сильного утверждения собеседника."},
+        {"text": "Я бы туда не пошла.", "fits": "no", "note": "Это буквальный перевод, он не подходит: go that far здесь образное выражение."},
+        {"text": "Полностью согласна, запускаем.", "fits": "no", "note": "Следом Дана приводит довод против, значит согласия нет."}
+      ],
+      "analysis": [
+        {"title": "Смысл против буквы", "text": "Буквально: «я бы не зашла так далеко». В контексте: «ты говоришь слишком сильно, я так не считаю». Выражение смягчает возражение."},
+        {"title": "Разговорные формы", "text": "gonna = going to, wouldn't = would not. В быстрой речи слова сливаются: «вуднт гоу зэт фа»."},
+        {"title": "Регистр", "text": "Формально: I'm afraid I can't entirely agree. Нейтрально: I wouldn't go that far. Прямо и грубо: No, it's not ready."},
+        {"title": "Позиции в споре", "text": "Возражение (I wouldn't go that far), согласие с доводом (Fair enough), компромисс (let's meet halfway)."}
+      ],
+      "exercises": [
+        {"id": "e1", "type": "choice", "skill": "listening", "prompt": "Что Дана говорит о состоянии продукта?", "options": ["Не все тесты проходят, он не вполне готов", "Он полностью готов", "Она отказывается с ним работать"], "answer": "Не все тесты проходят, он не вполне готов", "explanation": "Some tests are still failing."},
+        {"id": "e2", "type": "choice", "skill": "listening", "prompt": "Какой компромисс предлагает Дана?", "options": ["Сначала выпустить для небольшой группы", "Отложить запуск на год", "Заменить команду тестировщиков"], "answer": "Сначала выпустить для небольшой группы", "explanation": "How about releasing it to a small group first?"},
+        {"id": "e3", "type": "choice", "skill": "interpretation", "prompt": "Как лучше понять “I wouldn't go that far”?", "options": ["Осторожное возражение: так сильно говорить нельзя", "Я бы не пошла так далеко пешком", "Полное согласие"], "answer": "Осторожное возражение: так сильно говорить нельзя", "explanation": "Фраза отвечает на преувеличение (basically ready) и смягчает несогласие."},
+        {"id": "e4", "type": "choice", "skill": "interpretation", "prompt": "Какую позицию менеджер занимает в конце сцены?", "options": ["Компромисс", "Категорическое возражение", "Безразличие"], "answer": "Компромисс", "explanation": "Let's meet halfway: «встретимся посередине»."},
+        {"id": "e5", "type": "choice", "skill": "vocabulary", "prompt": "Что значит “Fair enough”?", "options": ["Резонно, принимаю довод", "Достаточно честно заплачено", "Хватит!"], "answer": "Резонно, принимаю довод", "explanation": "Fair enough признаёт, что довод собеседника справедлив."},
+        {"id": "e6", "type": "fill", "skill": "vocabulary", "prompt": "Разговорное “gonna” это сокращение от “going ____”.", "accepted": ["to"], "hint": "Короткий предлог.", "explanation": "gonna = going to."},
+        {"id": "e7", "type": "open", "skill": "application", "prompt": "Переформулируйте “I wouldn't go that far” более формально, одним предложением по-английски.", "groups": [["i'm afraid", "i am afraid", "i'm not sure", "i'm not convinced", "i don't entirely", "i do not entirely", "not entirely", "i wouldn't say", "i would not say", "i can't fully", "i'm not certain", "i don't think"]], "min_words": 5, "model_answer": "I'm afraid I can't entirely agree with that. / I'm not sure it's quite ready yet.", "explanation": "Проверка приблизительная: ищутся типичные формальные обороты. Сверьтесь с образцом."}
+      ],
+      "vocabulary": [
+        {"expr": "I wouldn't go that far", "ru": "Я бы так не сказал (мягкое возражение)", "example": "It's good, but I wouldn't go that far and call it perfect."},
+        {"expr": "Fair enough", "ru": "Резонно, ладно", "example": "You need more time? Fair enough."},
+        {"expr": "meet halfway", "ru": "найти компромисс", "example": "Let's meet halfway on the price."},
+        {"expr": "gonna", "ru": "going to (разговорное)", "example": "I'm gonna call her."}
+      ],
+      "quiz": [
+        {"q": "Что значит “Let's meet halfway”?", "options": ["Давай найдём компромисс", "Давай встретимся на полпути домой", "Давай уйдём пораньше"], "answer": "Давай найдём компромисс", "explanation": "Здесь выражение образное."},
+        {"q": "Какая реплика самая мягкая как возражение?", "options": ["I wouldn't go that far.", "You're wrong.", "No."], "answer": "I wouldn't go that far.", "explanation": "Остальные варианты звучат прямолинейно."},
+        {"q": "Разговорное “wanna” это ...", "options": ["want to", "was not", "will not"], "answer": "want to", "explanation": "Как и gonna, это разговорное сокращение."}
+      ]
+    },
+    {
+      "id": "c1-01",
+      "level": "C1",
+      "topic": "Дебаты и подтекст",
+      "title": "That's one way of looking at it",
+      "kind": "фильм",
+      "suggested_source": "Ориентир: телеинтервью или дебаты из британского фильма или сериала по лицензии. Реплики ниже учебные.",
+      "video": {"file": "c1-01.mp4", "url": ""},
+      "scene": [
+        {"speaker": "Host", "text": "The city council says the new tram line will cost less than planned.", "ru": "Городской совет говорит, что новая трамвайная линия обойдётся дешевле, чем планировалось."},
+        {"speaker": "Guest", "text": "That's one way of looking at it.", "ru": "Можно и так на это посмотреть."},
+        {"speaker": "Host", "text": "You don't agree?", "ru": "Вы не согласны?"},
+        {"speaker": "Guest", "text": "I'd say the figures leave out a few things. Like the delays.", "ru": "Я бы сказал, что в цифрах не учтено кое-что. Например, задержки."},
+        {"speaker": "Host", "text": "So the savings are on paper only?", "ru": "То есть экономия только на бумаге?"},
+        {"speaker": "Guest", "text": "I didn't say that. I'm just saying let's wait for the final bill.", "ru": "Я этого не говорил. Я лишь предлагаю дождаться итогового счёта."}
+      ],
+      "key_line": 1,
+      "context": "Эфир новостной программы. Гость не хочет прямо обвинять власти, но и не принимает версию совета.",
+      "interpretations": [
+        {"text": "Вежливо дистанцируется: не соглашается, но прямо этого не говорит.", "fits": "yes", "note": "Подтверждается тем, что гость сразу перечисляет упущения в расчётах."},
+        {"text": "Искренне признаёт, что у совета есть право на такую точку зрения.", "fits": "maybe", "note": "В другом контексте фраза может быть мирной. Здесь следующие реплики говорят против такого прочтения."},
+        {"text": "Меняет тему разговора.", "fits": "no", "note": "Гость остаётся в теме и уточняет свою позицию."}
+      ],
+      "analysis": [
+        {"title": "Прагматика", "text": "Фраза формально нейтральна (есть и другие взгляды), но на деле выполняет функцию косвенного несогласия. Говорящий не берёт на себя ответственность за резкое «вы неправы»."},
+        {"title": "Регистр", "text": "Вежливый, дипломатичный, характерный для публичных выступлений. Ирония возможна, но здесь скорее сдержанность."},
+        {"title": "Лексика", "text": "leave out: не учитывать, on paper: в теории, формально, final bill: итоговый счёт (здесь образно: реальные расходы)."},
+        {"title": "Ударение и пауза", "text": "Если выделить one («одна из точек зрения»), фраза звучит суше и скептичнее. Пауза перед фразой усиливает недоверие."},
+        {"title": "Отказ от вывода", "text": "I didn't say that: гость отказывается принимать чужую формулировку. Это защитный приём в публичных дебатах."}
+      ],
+      "exercises": [
+        {"id": "e1", "type": "choice", "skill": "listening", "prompt": "Что обсуждают ведущий и гость?", "options": ["Стоимость трамвайной линии", "Расписание трамваев", "Выборы мэра"], "answer": "Стоимость трамвайной линии", "explanation": "Речь о том, обойдётся ли линия дешевле плана."},
+        {"id": "e2", "type": "truefalse", "skill": "listening", "prompt": "The guest says directly that the savings do not exist.", "answer": false, "explanation": "Гость отвечает: I didn't say that."},
+        {"id": "e3", "type": "choice", "skill": "interpretation", "prompt": "Какова функция реплики “That's one way of looking at it” в этой сцене?", "options": ["Вежливо дистанцироваться, подразумевая несогласие", "Искренне согласиться", "Сменить тему"], "answer": "Вежливо дистанцироваться, подразумевая несогласие", "explanation": "Дальнейшие реплики показывают, что у гостя есть возражения."},
+        {"id": "e4", "type": "open", "skill": "interpretation", "prompt": "Объясните своими словами (по-русски или по-английски), какой подтекст у реплики гостя и по каким деталям сцены это видно.", "groups": [["не согла", "сомнева", "скептич", "disagree", "doubt", "skeptic", "sceptic"], ["вежлив", "косвен", "дипломат", "мягк", "polite", "indirect", "tactful", "diplomatic"], ["задерж", "цифр", "счёт", "счет", "расчёт", "расчет", "delay", "figures", "bill"]], "min_words": 12, "model_answer": "Гость вежливо и косвенно не соглашается с советом: он не говорит «вы неправы», но сразу указывает на упущенные в расчётах вещи (задержки) и просит дождаться итогового счёта.", "explanation": "Проверка приблизительная: ищутся три идеи (несогласие, вежливая форма, детали сцены). Сверьтесь с образцом."},
+        {"id": "e5", "type": "choice", "skill": "vocabulary", "prompt": "Что значит “savings on paper only”?", "options": ["Экономия есть только в расчётах, на деле её может не быть", "Экономия записана на бумажных носителях", "Экономия гарантирована договором"], "answer": "Экономия есть только в расчётах, на деле её может не быть", "explanation": "on paper: в теории или формально."},
+        {"id": "e6", "type": "fill", "skill": "vocabulary", "prompt": "I'd say the figures leave ____ a few things.", "accepted": ["out"], "hint": "Наречие: «не учитывать, пропускать».", "explanation": "leave out: пропускать, не учитывать."},
+        {"id": "e7", "type": "selfcheck", "skill": "application", "prompt": "Напишите свой русский перевод реплики “That's one way of looking at it” и добавьте 1-2 предложения ответа гостя, сохраняя подтекст.", "criteria": ["Перевод не звучит как искренняя похвала или согласие", "Сохранена вежливая форма", "Из текста понятно, что говорящий не согласен, хотя прямо этого не говорит"], "model_answer": "«Можно и так на это посмотреть. Правда, давайте сначала сверим цифры.»", "explanation": "Самооценка по критериям. Честно отметьте, что получилось."}
+      ],
+      "vocabulary": [
+        {"expr": "That's one way of looking at it", "ru": "Можно и так посмотреть (вежливое несогласие)", "example": "That's one way of looking at it, but I see it differently."},
+        {"expr": "leave out", "ru": "не учитывать, пропускать", "example": "The report leaves out important costs."},
+        {"expr": "on paper", "ru": "в теории, формально", "example": "On paper, the plan looks perfect."},
+        {"expr": "I didn't say that", "ru": "Я этого не говорил(а)", "example": "I didn't say that. I only said we should wait."}
+      ],
+      "quiz": [
+        {"q": "Какая реплика выражает самое косвенное несогласие?", "options": ["That's one way of looking at it.", "You are wrong.", "That is false."], "answer": "That's one way of looking at it.", "explanation": "Остальные варианты называют несогласие прямо."},
+        {"q": "Что значит “on paper”?", "options": ["в теории, формально", "на бумаге для печати", "в газете"], "answer": "в теории, формально", "explanation": "Выражение противопоставляет теорию практике."},
+        {"q": "Что значит “leave out”?", "options": ["не учитывать, пропускать", "уйти из дома", "оставить на потом"], "answer": "не учитывать, пропускать", "explanation": "leave out + что-то: исключить из рассмотрения."}
+      ]
+    },
+    {
+      "id": "c2-01",
+      "level": "C2",
+      "topic": "Ирония и двусмысленность",
+      "title": "Well, that was an interesting choice",
+      "kind": "фильм",
+      "suggested_source": "Ориентир: офисная или интеллектуальная британская комедия с сухой иронией, по лицензии. Реплики ниже учебные.",
+      "video": {"file": "c2-01.mp4", "url": ""},
+      "scene": [
+        {"speaker": "Ruth", "text": "I put forty slides of clip art in the final presentation. What did you think?", "ru": "Я вставила сорок слайдов с клипартом в итоговую презентацию. Что скажешь?"},
+        {"speaker": "Greg", "text": "Well, that was an interesting choice.", "ru": "Ну, это был интересный выбор."},
+        {"speaker": "Ruth", "text": "Is that a compliment?", "ru": "Это комплимент?"},
+        {"speaker": "Greg", "text": "It's a data point.", "ru": "Это просто факт для сведения."},
+        {"speaker": "Ruth", "text": "You could just say you hated it.", "ru": "Мог бы просто сказать, что тебе не понравилось."},
+        {"speaker": "Greg", "text": "I could. But then I'd have to explain why, and we'd be here till six.", "ru": "Мог бы. Но тогда пришлось бы объяснять почему, и мы просидели бы до шести."}
+      ],
+      "key_line": 1,
+      "context": "Коллеги обсуждают презентацию после показа. Грег избегает прямой оценки, а Рут быстро чувствует подвох.",
+      "interpretations": [
+        {"text": "Скрытая критика: Грег называет выбор «интересным», подразумевая, что он неудачный.", "fits": "yes", "note": "Подтверждается реакцией Рут, репликой It's a data point и финальной шуткой."},
+        {"text": "Искренний интерес: ему правда любопытно, почему Рут так решила.", "fits": "maybe", "note": "Само слово interesting нейтрально, но в этой сцене сухие реплики Грега делают такое прочтение маловероятным."},
+        {"text": "Одобрение: Грегу понравилось.", "fits": "no", "note": "Рут сама спрашивает, комплимент ли это, и Грег не подтверждает."}
+      ],
+      "analysis": [
+        {"title": "Буквальный и подразумеваемый смысл", "text": "Буквально: «любопытный, вызывающий интерес выбор». Подразумевается: «я бы так не сделал, но не хочу говорить прямо»."},
+        {"title": "Эвфемизм и сарказм", "text": "Interesting часто смягчает критику. Это эвфемизм, а не обязательно сарказм: ирония здесь сдержанная и вежливая."},
+        {"title": "Сухой юмор", "text": "It's a data point: Грег превращает оценку в научно-нейтральную формулировку, которая ничего не оценивает. Комический эффект возникает из несоответствия тона и ситуации."},
+        {"title": "Стратегия говорящего", "text": "Грег избегает конфликта, оставляя себе возможность отрицать критику, но даёт собеседнице всё необходимое, чтобы понять намёк."},
+        {"title": "Допустимые интерпретации", "text": "Без контекста фраза неоднозначна: это может быть интерес, вежливое уклонение или сарказм. Сарказм определяется по реакции собеседника, паузе и интонации."}
+      ],
+      "exercises": [
+        {"id": "e1", "type": "choice", "skill": "listening", "prompt": "Что Рут сделала с презентацией?", "options": ["Вставила сорок слайдов с клипартом", "Удалила все слайды", "Показала видеоролик"], "answer": "Вставила сорок слайдов с клипартом", "explanation": "Первая реплика Рут: forty slides of clip art."},
+        {"id": "e2", "type": "truefalse", "skill": "listening", "prompt": "Greg says directly that he hated the presentation.", "answer": false, "explanation": "Грег избегает прямой оценки, а Рут сама предлагает слово hated."},
+        {"id": "e3", "type": "choice", "skill": "interpretation", "prompt": "Как лучше всего понять слово “interesting” в этой сцене?", "options": ["Вежливая, ироничная форма критики", "Искренняя похвала", "Нейтральное описание без оценки"], "answer": "Вежливая, ироничная форма критики", "explanation": "Об этом говорят реакция Рут и сухие реплики Грега. Но без контекста слово остаётся неоднозначным."},
+        {"id": "e4", "type": "open", "skill": "interpretation", "prompt": "Предложите две возможные интерпретации реплики Грега и объясните, какая вам кажется более вероятной и почему (по-русски или по-английски).", "groups": [["ирони", "сарказ", "эвфемизм", "вежлив", "irony", "sarcas", "euphemism", "polite"], ["клипарт", "слайд", "data point", "реакци", "объяснять", "шесть", "clip", "slide", "reaction", "explain"]], "min_words": 15, "model_answer": "1) Скрытая критика: «интересный» заменяет «неудачный», на это указывают вопрос Рут, фраза «data point» и шутка про объяснения до шести. 2) Искренний интерес: Грег мог бы действительно удивиться выбору. Первая версия вероятнее из-за дальнейших реплик.", "explanation": "Проверка приблизительная: ищутся идея иронии или вежливости и опора на детали сцены."},
+        {"id": "e5", "type": "choice", "skill": "vocabulary", "prompt": "Что значит реплика “It's a data point” в этом контексте?", "options": ["Сухая уклончивая реплика: ни похвала, ни прямая критика", "Точная критика с цифрами", "Просьба показать данные"], "answer": "Сухая уклончивая реплика: ни похвала, ни прямая критика", "explanation": "Грег превращает оценку в нейтральное наблюдение."},
+        {"id": "e6", "type": "choice", "skill": "vocabulary", "prompt": "Какой русский перевод лучше сохраняет тон реплики “Well, that was an interesting choice”?", "options": ["Ну... выбор, скажем так, неординарный", "Отличный выбор, поздравляю!", "Я бы выбрал другой слайд"], "answer": "Ну... выбор, скажем так, неординарный", "explanation": "Он сохраняет сдержанность, паузу и подтекст. Второй вариант искажает смысл, третий делает критику прямой."},
+        {"id": "e7", "type": "selfcheck", "skill": "application", "prompt": "Напишите свой мини-диалог из 3-4 реплик по-английски, где одна реплика внешне вежливая, но по сути критичная.", "criteria": ["Есть реплика с двойным смыслом: внешне вежливая, по сути критичная", "Собеседник реагирует так, что видно: подтекст понят", "Реплики звучат естественно для разговорного английского"], "model_answer": "A: How was my cooking? B: Well, you certainly didn't hold back on the salt. A: So it was bad? B: I'm just glad we had water.", "explanation": "Самооценка по критериям. Честно отметьте, что получилось."}
+      ],
+      "vocabulary": [
+        {"expr": "an interesting choice", "ru": "интересный выбор (часто эвфемизм критики)", "example": "Well, that's an interesting choice of colour."},
+        {"expr": "It's a data point", "ru": "это просто факт для сведения (сухая уклончивость)", "example": "He said he didn't like it. Fine, it's a data point."},
+        {"expr": "hold back", "ru": "сдерживаться", "example": "She didn't hold back in her review."},
+        {"expr": "dry humour", "ru": "сухой юмор", "example": "His dry humour takes a while to get used to."}
+      ],
+      "quiz": [
+        {"q": "Что такое эвфемизм?", "options": ["Мягкое слово вместо резкого", "Грубое слово", "Устаревшее слово"], "answer": "Мягкое слово вместо резкого", "explanation": "Interesting нередко работает как эвфемизм для критики."},
+        {"q": "Как чаще всего определяют сарказм в речи?", "options": ["По интонации, паузе и реакции собеседника", "По длине предложения", "Только по словарю"], "answer": "По интонации, паузе и реакции собеседника", "explanation": "Одни слова без контекста не показывают сарказм."},
+        {"q": "Что значит “dry humour”?", "options": ["Сухой, невозмутимый юмор", "Юмор про погоду", "Грубые шутки"], "answer": "Сухой, невозмутимый юмор", "explanation": "Шутка подаётся с серьёзным лицом и без эмоций."}
+      ]
+    }
+  ]
+}
